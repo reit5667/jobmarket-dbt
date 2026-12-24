@@ -1,0 +1,10 @@
+CLAUDE.md
+.env
+data/raw/
+*_sample.json
+logs/
+target/
+__pycache__/
+.venv/
+.vscode/
+.DS_Store

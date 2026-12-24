@@ -1,0 +1,16 @@
+company,ats,token,status,seen_jobs,note,copy_date
+Adyen,greenhouse,adyen,ok,170+,data roles in Amsterdam,2026-10-31
+HelloFresh,greenhouse,hellofresh,ok,124+,data roles in Warsaw and Paris,2026-10-27
+SumUp,greenhouse,sumup,ok,200+,data platform role in Berlin,2026-10-17
+GitLab,greenhouse,gitlab,ok,142+,remote data roles,2026-11-11
+Monzo,greenhouse,monzo,ok,59,data roles in UK and Barcelona,2026-11-21
+Datadog,greenhouse,datadog,ok,74+,research roles in Paris,2026-11-27
+N26,greenhouse,n26,ok,39,data analysts in Barcelona,2026-10-24
+DeepL,ashby,deepl,ok,5+,ML manager in London,2026-12-24
+n8n,ashby,n8n,ok,5+,no data roles in visible part,2026-12-24
+Celonis,greenhouse,celonis,ok,54+,no European data roles in visible part,2026-11-01
+Contentful,greenhouse,contentful,ok,24,no European data titles,2026-10-25
+GetYourGuide,greenhouse,getyourguide,empty,0,find current job board,2026-11-08
+Spotify,lever,spotify,empty,0,find current job board,2026-12-23
+Qonto,lever,qonto,empty,0,find current job board,2026-12-23
+Deel,ashby,deel,doubtful,1,probably not the main board,unknown
