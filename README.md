@@ -13,5 +13,5 @@
     cp .env.example .env   # если .env ещё нет
     docker compose up -d
 Airflow: http://localhost:8080, пароль admin:
-    docker compose exec airflow cat /opt/airflow/simple_auth_manager_passwords.json.generated
+    cat docker/auth/passwords.json
 Postgres: localhost:5433, база jobs.
